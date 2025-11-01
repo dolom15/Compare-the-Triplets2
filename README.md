@@ -1,1 +1,1 @@
-# Compare-the-Triplets2
+# Compare-the-Triplets2 This code compares two lists of three integers each, `a` and `b`, awarding a point to Alice or Bob whenever their corresponding element is greater, and returns their scores as a list. It reads the input from the console, calculates the scores using `compareTriplets`, and writes the result to the specified output file.
